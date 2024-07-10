@@ -1,1 +1,1 @@
-Welcome to the bbgwiki wiki!
+The wiki for the bbgwiki!
